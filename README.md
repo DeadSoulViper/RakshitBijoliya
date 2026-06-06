@@ -2,7 +2,7 @@
 
 # Rakshit Bijoliya
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:2563EB,100:7C3AED&height=170&section=header&text=Rakshit%20Bijoliya&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=B.Tech%20CSE%20Student%20%7C%20AI%20%26%20ML%20Enthusiast%20%7C%20UI%2FUX%20Designer&descAlignY=56&descSize=16)
+
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=700&color=22D3EE&center=true&vCenter=true&width=850&lines=AI+%26+Machine+Learning+Enthusiast;Web+Development+%7C+Cloud+Computing;System+Design+%7C+Scalable+Solutions;UI%2FUX+Designer+focused+on+clean+experiences;Always+learning%2C+creating%2C+and+growing)
 
